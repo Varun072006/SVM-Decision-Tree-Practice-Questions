@@ -13,7 +13,7 @@ The focus is on understanding **classification, kernels, decision boundaries, tr
 - **Output:** Report accuracy and visualize the decision boundary.
 
 📷 Example:  
-![Q1 Linear SVM](Images\SVM_linear.png)
+![Q1 Linear SVM](Images/SVM_linear.png)
 
 ---
 
@@ -24,10 +24,10 @@ The focus is on understanding **classification, kernels, decision boundaries, tr
 
 📷 Example:  
 Linear Kernel  
-![Q2 Linear Kernel](Images\SVM_linear_kernel.png)  
+![Q2 Linear Kernel](Images/SVM_linear_kernel.png)  
 
 RBF Kernel  
-![Q2 RBF Kernel](Images\SVM_with_RBF_kernel.png)
+![Q2 RBF Kernel](Images/SVM_with_RBF_kernel.png)
 
 ---
 
@@ -37,7 +37,7 @@ RBF Kernel
 - **Output:** Confusion matrix and accuracy score.
 
 📷 Example:  
-![Q3 Confusion Matrix](Images\Multiclass_SVM.png)
+![Q3 Confusion Matrix](Images/Multiclass_SVM.png)
 
 ---
 
@@ -47,7 +47,7 @@ RBF Kernel
 - **Output:** Visualize the tree and report test accuracy.
 
 📷 Example:  
-![Q4 Decision Tree](Images\Decision_tree.png)
+![Q4 Decision Tree](Images/Decision_tree.png)
 
 ---
 
